@@ -1,0 +1,1 @@
+cmd_/root/repos/hello12_mod/hello1/hello1.ko := arm-linux-gnueabihf-ld -r -EL -z noexecstack --no-warn-rwx-segments -T ./scripts/module-common.lds -T ./arch/arm/kernel/module.lds  --build-id  -o /root/repos/hello12_mod/hello1/hello1.ko /root/repos/hello12_mod/hello1/hello1.o /root/repos/hello12_mod/hello1/hello1.mod.o ;  true
